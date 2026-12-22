@@ -93,7 +93,7 @@ DeclareOperation( "DirectSumOfAlgebraHomomorphisms",
 ## an action <C>actB3</C> of <C>A3</C> on an isomorphic <C>B3</C>.
 ## In the example here we construct <C>actA3</C>, with <C>A3</C> acting
 ## on itself, formed using <C>AlgebraActionByMultipliers</C>.
-## Then we construct the direcct sum of these actions.
+## Then we construct the direct sum of these actions.
 ## </Description>
 ## </ManSection>
 ## <Example>
@@ -123,7 +123,6 @@ DeclareOperation( "AlgebraActionOnDirectSum",
 ## <Oper Name="DirectSumOfAlgebraActions" Arg="act act" />
 ##
 ## <Description>
-## Let 
 ## If <M>\alpha_1 : A_1 \to C_1</M> is an action on algebra <M>B_1</M>,
 ## and <M>\alpha_2 : A_2 \to C_2</M> is an action on algebra <M>B_2</M>, 
 ## then <M>A_1 \oplus A_2</M> acts on the direct sum <M>B_1 \oplus B_2</M>
