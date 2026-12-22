@@ -75,7 +75,7 @@
 
 ## 1.15 (2018-01-09)
 
- * (09/01/18) correction the release archive
+ * (09/01/18) correction to the release archive
 
 ## 1.14 (2017-12-02)
 
@@ -92,4 +92,4 @@
 
 ## 1.12 (2015-11-14)
 
- * Version 1.12 was prepared for the 4.* release at November 2015.
+ * Version 1.12 was prepared for the 4.* release in November 2015.

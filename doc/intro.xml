@@ -38,7 +38,7 @@ crossed modules and cat<M>^{1}</M>-groups and their morphisms
 This package includes functions for computing crossed modules of algebras, 
 cat<M>^{1}</M>-algebras and their
 morphisms by analogy with <E>computational group theory</E>. 
-We will concentrate on group rings over of abelian groups over finite fields because these algebras are conveniently implemented in &GAP;.
+We will concentrate on group rings of abelian groups over finite fields because these algebras are conveniently implemented in &GAP;.
 The tools needed are the group algebras in which the group algebra functor 
 <M>\mathcal{K}(.):Gr\rightarrow Alg</M> 
 is left adjoint to the unit group functor 

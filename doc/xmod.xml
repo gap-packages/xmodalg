@@ -55,7 +55,7 @@ The details of these implementations can be found in <Cite Key="aodabas1"/>.
    <Prop Name="IsPreXModAlgebra"
          Arg="X0" />
 <Description> 
-These two global function call one of the following six operations, 
+These two global functions call one of the following six operations, 
 depending on the arguments supplied.
 The two properties listed are assigned as appropriate to the resulting
 structures.
@@ -322,7 +322,7 @@ for all <M>r\in R</M>, <M>s\in S,</M>
 the pair <M>(\theta ,\varphi )</M> is called a morphism between 
 <M>\mathbb{X}</M> and <M>\mathbb{X}^{\prime } </M>
 <P/>
-The conditions can be thought as the commutativity of the following diagrams: 
+The conditions can be thought of as the commutativity of the following diagrams: 
 
 <Display>
 \xymatrix@R=40pt@C=40pt{
