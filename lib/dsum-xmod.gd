@@ -170,9 +170,9 @@ DeclareOperation( "DirectSumOfAlgebraActions",
 ## <Oper Name="DirectSumOfXModAlgebras" Arg="X1 X2" />
 ##
 ## <Description>
-## In Sections <Ref Sect="DirectSumOfAlgebraHomomorphisms" />
-## and <Ref Sect="DirectSumOfAlgebraActions" />
-## we constructed direct sums of algebra homomorphisms and algebra actions.
+## The operations <C>DirectSumOfAlgebraHomomorphisms</C>
+## and <C>DirectSumOfAlgebraActions</C>
+## construct direct sums of algebra homomorphisms and algebra actions.
 ## So, given two crossed modules of algebras <M>X_1, X_2</M>,
 ## we can form the direct sums of their boundaries and actions
 ## to form a direct sum <M>X_1 \oplus X_2</M> of crossed modules.
