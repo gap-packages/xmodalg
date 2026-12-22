@@ -68,6 +68,7 @@
   <year>2000</year>
   <volume>10</volume>
   <pages>407--424</pages>
+  <doi>10.1142/S0218196700000170</doi>
 </article></entry>
 
 <entry id="arvasi2"><article>
@@ -82,6 +83,7 @@
   <volume>181</volume> 
   <pages>426--448</pages> 
   <year>1996</year> 
+  <doi>10.1006/jabr.1996.0128</doi>
 </article></entry>
 
 <entry id="arvasi3"><article>
@@ -96,6 +98,7 @@
   <volume>6</volume> 
   <pages>455--471</pages> 
   <year>1998</year> 
+  <doi>10.1023/A:1008686023366</doi>
 </article></entry>
 
 <entry id="arvasi4"><article>
@@ -108,6 +111,7 @@
   <volume>11</volume> 
   <pages>487--506</pages> 
   <year>2003</year> 
+  <doi>10.1023/A:1026135404762</doi>
 </article></entry>
 
 <entry id="arvasi_odabas"><article>
@@ -120,6 +124,7 @@
   <volume>15</volume> 
   <pages>1650185 (12 pages)</pages> 
   <year>2016</year> 
+  <doi>10.1142/S0219498816501851</doi>
 </article></entry>
 
 <entry id="brown1"><inproceedings>
@@ -132,6 +137,7 @@
   <volume>48</volume> 
   <publisher>London Mathematical Society</publisher> 
   <year>1982</year> 
+  <doi>10.1017/cbo9780511758935.012</doi>
 </inproceedings></entry>
 
 <entry id="brown2"><article>
@@ -143,6 +149,7 @@
   <volume>19</volume> 
   <pages>113--134</pages> 
   <year>1987</year> 
+  <doi>10.1112/blms/19.2.113</doi>
 </article></entry>
 
 <entry id="ellis1"><article>
@@ -154,6 +161,7 @@
   <volume>52</volume> 
   <pages>277--282</pages> 
   <year>1988</year> 
+  <doi>10.1016/0022-4049(88)90095-3</doi>
 </article></entry>
 
 <entry id="loday"><article>
@@ -165,6 +173,7 @@
   <volume>24</volume> 
   <pages>179--202</pages> 
   <year>1982</year> 
+  <doi>10.1016/0022-4049(82)90014-7</doi>
 </article></entry>
 
 <entry id="mosa"><phdthesis>
@@ -203,6 +212,7 @@
   <volume>109</volume> 
   <pages>415--429</pages> 
   <year>1987</year> 
+  <doi>10.1016/0021-8693(87)90147-5</doi>
 </article></entry>
 
 <entry id="whitehead"><article>
@@ -214,6 +224,7 @@
   <year>1949</year>
   <volume>55</volume>
   <pages>453--496</pages>
+  <doi>10.1090/S0002-9904-1949-09213-3</doi>
 </article></entry> 
 
 </file>
